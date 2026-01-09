@@ -1,4 +1,4 @@
 Bread: White
-Meat: Turkey
+Meat: chicken spicy
 Cheese: Cheddar
 Condiment: Mayo
